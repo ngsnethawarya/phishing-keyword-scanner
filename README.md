@@ -9,7 +9,6 @@ This project scans text for common phishing warning signs.
 - Payment requests
 - Account verification wording
 
- 
 ## Why it matters
 Phishing is one of the most common attack methods. This project helps users recognize suspicious message patterns.
 ## Skills practiced
